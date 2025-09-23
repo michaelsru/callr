@@ -9,7 +9,6 @@
 /* Begin PBXBuildFile section */
 		A1234567890ABCDEF1234567 /* CallrApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1234567890ABCDEF1234566 /* CallrApp.swift */; };
 		A1234567890ABCDEF1234569 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1234567890ABCDEF1234568 /* ContentView.swift */; };
-		A1234567890ABCDEF123456B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1234567890ABCDEF123456A /* Assets.xcassets */; };
 		A1234567890ABCDEF123456E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1234567890ABCDEF123456D /* Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
 
@@ -17,7 +16,6 @@
 		A1234567890ABCDEF1234563 /* Callr.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Callr.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A1234567890ABCDEF1234566 /* CallrApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallrApp.swift; sourceTree = "<group>"; };
 		A1234567890ABCDEF1234568 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		A1234567890ABCDEF123456A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A1234567890ABCDEF123456D /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -32,7 +30,7 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		A1234567890ABCDEF123455A /* Callr */ = {
+		A1234567890ABCDEF123455A = {
 			isa = PBXGroup;
 			children = (
 				A1234567890ABCDEF1234565 /* Callr */,
@@ -53,7 +51,6 @@
 			children = (
 				A1234567890ABCDEF1234566 /* CallrApp.swift */,
 				A1234567890ABCDEF1234568 /* ContentView.swift */,
-				A1234567890ABCDEF123456A /* Assets.xcassets */,
 				A1234567890ABCDEF123456C /* Preview Content */,
 			);
 			path = Callr;
@@ -126,7 +123,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				A1234567890ABCDEF123456E /* Preview Assets.xcassets in Resources */,
-				A1234567890ABCDEF123456B /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -272,6 +268,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Callr/Preview Content\"";
+				DEVELOPMENT_TEAM = 754V77X9Z9;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs microphone access to process phone call audio for automated navigation.";
@@ -301,6 +298,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Callr/Preview Content\"";
+				DEVELOPMENT_TEAM = 754V77X9Z9;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs microphone access to process phone call audio for automated navigation.";
